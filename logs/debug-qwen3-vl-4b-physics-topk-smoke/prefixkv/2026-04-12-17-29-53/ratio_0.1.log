@@ -1,0 +1,14 @@
+[INFO] ratio=0.1 start, samples=1, mode=conf-replay
+[STAGE] ratio=0.1 sample=1/1 generation start max_new_tokens=32768
+[GEN_PROGRESS] ratio=0.1 sample=1/1 generated=256/32768
+[GEN_PROGRESS] ratio=0.1 sample=1/1 generated=512/32768
+[GEN_PROGRESS] ratio=0.1 sample=1/1 generated=768/32768
+[GEN_PROGRESS] ratio=0.1 sample=1/1 generated=1024/32768
+[GEN_PROGRESS] ratio=0.1 sample=1/1 generated=1280/32768
+[GEN_PROGRESS] ratio=0.1 sample=1/1 generated=1536/32768
+[GEN_PROGRESS] ratio=0.1 sample=1/1 generated=1792/32768
+[GEN_PROGRESS] ratio=0.1 sample=1/1 generated=2048/32768
+[GEN_PROGRESS] ratio=0.1 sample=1/1 generated=2304/32768
+[GEN_PROGRESS] ratio=0.1 sample=1/1 generated=2560/32768
+[GEN_PROGRESS] ratio=0.1 sample=1/1 generated=2816/32768
+[GEN_PROGRESS] ratio=0.1 sample=1/1 generated=3072/32768

@@ -1,0 +1,49 @@
+{
+  "args": {
+    "model_path": "./models/Qwen3-VL-4B-Thinking",
+    "data_path": "./data/mmmu/Physics/validation-00000-of-00001.parquet",
+    "eval_samples": 1,
+    "ratios": "0.1",
+    "exp_name": "debug-qwen3-vl-4b-physics-topk-smoke",
+    "method": "prefixkv",
+    "start_size": 1,
+    "recent_size": 2047,
+    "max_new_tokens": 32768,
+    "max_image_size": 768,
+    "prompt_style": "strict",
+    "profile": false,
+    "online_profile": false,
+    "progress_every": 1,
+    "stage_every": 1,
+    "print_samples": true,
+    "print_max_chars": 4000,
+    "local_files_only": true,
+    "load_8bit": false,
+    "load_4bit": false,
+    "device": "cuda",
+    "dump_topk": 5,
+    "generation_progress_every": 128,
+    "stop_on_answer_pattern": true,
+    "answer_pattern_check_every": 16
+  },
+  "ratios": [
+    0.1
+  ],
+  "results": [
+    {
+      "ratio": 0.1,
+      "total": 1,
+      "correct": 1,
+      "acc": 1.0,
+      "mean_standard_ppl": 64.51407623291016,
+      "mean_optimized_ppl": null,
+      "mean_gold_choice_prob": null,
+      "mean_sample_sec": 569.4060603559483,
+      "mean_generation_sec": 287.61383054801263,
+      "mean_output_sec": 287.61383054801263,
+      "mean_scoring_sec": 281.72822906193323,
+      "ratio_log_file": "logs/debug-qwen3-vl-4b-physics-topk-smoke/prefixkv/2026-04-12-17-31-52/ratio_0.1.log",
+      "detail_file": "logs/debug-qwen3-vl-4b-physics-topk-smoke/prefixkv/2026-04-12-17-31-52/ratio_0.1_details.jsonl"
+    }
+  ]
+}

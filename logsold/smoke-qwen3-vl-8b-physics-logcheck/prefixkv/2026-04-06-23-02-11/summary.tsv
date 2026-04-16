@@ -1,0 +1,2 @@
+ratio	total	correct	acc	mean_standard_ppl	mean_optimized_ppl	mean_gold_choice_prob	ratio_log_file	detail_file
+0.5	1	1	1.000000	32.392021	2.495213	0.400767	logs/smoke-qwen3-vl-8b-physics-logcheck/prefixkv/2026-04-06-23-02-11/ratio_0.5.log	logs/smoke-qwen3-vl-8b-physics-logcheck/prefixkv/2026-04-06-23-02-11/ratio_0.5_details.jsonl

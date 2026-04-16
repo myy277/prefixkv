@@ -1,0 +1,66 @@
+{
+  "args": {
+    "model_path": "./models/Qwen3-VL-8B-Thinking",
+    "data_path": "./data/mmmu/Finance/validation-00000-of-00001.parquet",
+    "eval_samples": -1,
+    "ratios": "0.1,0.4,0.7,0.9",
+    "exp_name": "Qwen3-VL-8B-Thinking-mmmu-Finance",
+    "method": "prefixkv",
+    "start_size": 1,
+    "recent_size": 2047,
+    "max_new_tokens": 32768,
+    "max_image_size": 768,
+    "prompt_style": "strict",
+    "profile": false,
+    "online_profile": true,
+    "stop_on_answer_tag": true,
+    "progress_every": 1,
+    "stage_every": 1,
+    "print_samples": true,
+    "print_max_chars": 4000,
+    "local_files_only": true,
+    "load_8bit": false,
+    "load_4bit": false,
+    "device": "cuda"
+  },
+  "ratios": [
+    0.1,
+    0.4,
+    0.7,
+    0.9
+  ],
+  "results": [
+    {
+      "ratio": 0.1,
+      "total": 30,
+      "correct": 22,
+      "acc": 0.7333333333333333,
+      "mean_symbolic_ppl": 185244951.6212068,
+      "detail_file": "logs/Qwen3-VL-8B-Thinking-mmmu-Finance/prefixkv/2026-04-05-21-11-55/ratio_0.1_details.jsonl"
+    },
+    {
+      "ratio": 0.4,
+      "total": 30,
+      "correct": 22,
+      "acc": 0.7333333333333333,
+      "mean_symbolic_ppl": 185244951.6212068,
+      "detail_file": "logs/Qwen3-VL-8B-Thinking-mmmu-Finance/prefixkv/2026-04-05-21-11-55/ratio_0.4_details.jsonl"
+    },
+    {
+      "ratio": 0.7,
+      "total": 30,
+      "correct": 22,
+      "acc": 0.7333333333333333,
+      "mean_symbolic_ppl": 185244951.6212068,
+      "detail_file": "logs/Qwen3-VL-8B-Thinking-mmmu-Finance/prefixkv/2026-04-05-21-11-55/ratio_0.7_details.jsonl"
+    },
+    {
+      "ratio": 0.9,
+      "total": 30,
+      "correct": 22,
+      "acc": 0.7333333333333333,
+      "mean_symbolic_ppl": 185244951.6212068,
+      "detail_file": "logs/Qwen3-VL-8B-Thinking-mmmu-Finance/prefixkv/2026-04-05-21-11-55/ratio_0.9_details.jsonl"
+    }
+  ]
+}

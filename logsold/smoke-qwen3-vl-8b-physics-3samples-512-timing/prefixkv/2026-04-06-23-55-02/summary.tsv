@@ -1,0 +1,3 @@
+ratio	total	correct	acc	mean_standard_ppl	mean_optimized_ppl	mean_gold_choice_prob	mean_sample_sec	mean_generation_sec	mean_output_sec	mean_scoring_sec	ratio_log_file	detail_file
+0.3	3	2	0.666667	192.240370			19.214090	9.665320	9.665320	9.522642	logs/smoke-qwen3-vl-8b-physics-3samples-512-timing/prefixkv/2026-04-06-23-55-02/ratio_0.3.log	logs/smoke-qwen3-vl-8b-physics-3samples-512-timing/prefixkv/2026-04-06-23-55-02/ratio_0.3_details.jsonl
+0.6	3	2	0.666667	977.046146			18.924845	9.405021	9.405021	9.507976	logs/smoke-qwen3-vl-8b-physics-3samples-512-timing/prefixkv/2026-04-06-23-55-02/ratio_0.6.log	logs/smoke-qwen3-vl-8b-physics-3samples-512-timing/prefixkv/2026-04-06-23-55-02/ratio_0.6_details.jsonl

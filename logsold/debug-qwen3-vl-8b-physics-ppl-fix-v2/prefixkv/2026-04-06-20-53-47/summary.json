@@ -1,0 +1,78 @@
+{
+  "args": {
+    "model_path": "./models/Qwen3-VL-8B-Thinking",
+    "data_path": "./data/mmmu/Physics/validation-00000-of-00001.parquet",
+    "eval_samples": 10,
+    "ratios": "0.1,0.4,0.7,0.9",
+    "exp_name": "debug-qwen3-vl-8b-physics-ppl-fix-v2",
+    "method": "prefixkv",
+    "start_size": 1,
+    "recent_size": 2047,
+    "max_new_tokens": 32,
+    "max_image_size": 768,
+    "prompt_style": "fast",
+    "profile": false,
+    "online_profile": true,
+    "stop_on_answer_tag": true,
+    "progress_every": 1,
+    "stage_every": 1,
+    "print_samples": true,
+    "print_max_chars": 1200,
+    "local_files_only": true,
+    "load_8bit": false,
+    "load_4bit": false,
+    "device": "cuda"
+  },
+  "ratios": [
+    0.1,
+    0.4,
+    0.7,
+    0.9
+  ],
+  "results": [
+    {
+      "ratio": 0.1,
+      "total": 10,
+      "correct": 3,
+      "acc": 0.3,
+      "mean_eval_ppl": 247.71618761757253,
+      "mean_answer_ppl": 248.11988220214843,
+      "mean_choice_ppl": 247.71618761757253,
+      "mean_gold_choice_prob": 0.48664394051302223,
+      "detail_file": "logs/debug-qwen3-vl-8b-physics-ppl-fix-v2/prefixkv/2026-04-06-20-53-47/ratio_0.1_details.jsonl"
+    },
+    {
+      "ratio": 0.4,
+      "total": 10,
+      "correct": 2,
+      "acc": 0.2,
+      "mean_eval_ppl": 46.21675833207079,
+      "mean_answer_ppl": 230.9679412841797,
+      "mean_choice_ppl": 46.21675833207079,
+      "mean_gold_choice_prob": 0.30626507515553386,
+      "detail_file": "logs/debug-qwen3-vl-8b-physics-ppl-fix-v2/prefixkv/2026-04-06-20-53-47/ratio_0.4_details.jsonl"
+    },
+    {
+      "ratio": 0.7,
+      "total": 10,
+      "correct": 4,
+      "acc": 0.4,
+      "mean_eval_ppl": 21.916907379776244,
+      "mean_answer_ppl": 576.022587966919,
+      "mean_choice_ppl": 21.916907379776244,
+      "mean_gold_choice_prob": 0.3774390301667154,
+      "detail_file": "logs/debug-qwen3-vl-8b-physics-ppl-fix-v2/prefixkv/2026-04-06-20-53-47/ratio_0.7_details.jsonl"
+    },
+    {
+      "ratio": 0.9,
+      "total": 10,
+      "correct": 4,
+      "acc": 0.4,
+      "mean_eval_ppl": 51.89265257209174,
+      "mean_answer_ppl": 479.22525177001955,
+      "mean_choice_ppl": 51.89265257209174,
+      "mean_gold_choice_prob": 0.31510663966182617,
+      "detail_file": "logs/debug-qwen3-vl-8b-physics-ppl-fix-v2/prefixkv/2026-04-06-20-53-47/ratio_0.9_details.jsonl"
+    }
+  ]
+}

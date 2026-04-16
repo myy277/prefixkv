@@ -1,0 +1,61 @@
+{
+  "args": {
+    "model_path": "./models/Qwen3-VL-8B-Thinking",
+    "data_path": "./data/mmmu/Physics/validation-00000-of-00001.parquet",
+    "eval_samples": 3,
+    "ratios": "0.3,0.6",
+    "exp_name": "smoke-qwen3-vl-8b-physics-3samples-512-timing",
+    "method": "prefixkv",
+    "start_size": 1,
+    "recent_size": 2047,
+    "max_new_tokens": 512,
+    "max_image_size": 768,
+    "prompt_style": "strict",
+    "profile": false,
+    "online_profile": true,
+    "progress_every": 1,
+    "stage_every": 1,
+    "print_samples": true,
+    "print_max_chars": 4000,
+    "local_files_only": true,
+    "load_8bit": false,
+    "load_4bit": false,
+    "device": "cuda"
+  },
+  "ratios": [
+    0.3,
+    0.6
+  ],
+  "results": [
+    {
+      "ratio": 0.3,
+      "total": 3,
+      "correct": 2,
+      "acc": 0.6666666666666666,
+      "mean_standard_ppl": 192.24036979675293,
+      "mean_optimized_ppl": null,
+      "mean_gold_choice_prob": null,
+      "mean_sample_sec": 19.214089553647984,
+      "mean_generation_sec": 9.665319904646216,
+      "mean_output_sec": 9.665319904646216,
+      "mean_scoring_sec": 9.522642416297458,
+      "ratio_log_file": "logs/smoke-qwen3-vl-8b-physics-3samples-512-timing/prefixkv/2026-04-06-23-55-02/ratio_0.3.log",
+      "detail_file": "logs/smoke-qwen3-vl-8b-physics-3samples-512-timing/prefixkv/2026-04-06-23-55-02/ratio_0.3_details.jsonl"
+    },
+    {
+      "ratio": 0.6,
+      "total": 3,
+      "correct": 2,
+      "acc": 0.6666666666666666,
+      "mean_standard_ppl": 977.0461463928223,
+      "mean_optimized_ppl": null,
+      "mean_gold_choice_prob": null,
+      "mean_sample_sec": 18.92484479304403,
+      "mean_generation_sec": 9.405021476986198,
+      "mean_output_sec": 9.405021476986198,
+      "mean_scoring_sec": 9.50797586205105,
+      "ratio_log_file": "logs/smoke-qwen3-vl-8b-physics-3samples-512-timing/prefixkv/2026-04-06-23-55-02/ratio_0.6.log",
+      "detail_file": "logs/smoke-qwen3-vl-8b-physics-3samples-512-timing/prefixkv/2026-04-06-23-55-02/ratio_0.6_details.jsonl"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+[INFO] ratio=0.1 start, samples=1, mode=conf-replay
+[STAGE] ratio=0.1 sample=1/1 generation start max_new_tokens=32768

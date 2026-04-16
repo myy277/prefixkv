@@ -1,0 +1,66 @@
+{
+  "args": {
+    "model_path": "./models/Qwen3-VL-8B-Thinking",
+    "data_path": "./data/mmmu/Physics/validation-00000-of-00001.parquet",
+    "eval_samples": 8,
+    "ratios": "0.1,0.4,0.7,0.9",
+    "exp_name": "debug-qwen3-vl-8b-physics-ratio",
+    "method": "prefixkv",
+    "start_size": 1,
+    "recent_size": 2047,
+    "max_new_tokens": 2048,
+    "max_image_size": 768,
+    "prompt_style": "strict",
+    "profile": false,
+    "online_profile": true,
+    "stop_on_answer_tag": true,
+    "progress_every": 1,
+    "stage_every": 1,
+    "print_samples": true,
+    "print_max_chars": 4000,
+    "local_files_only": true,
+    "load_8bit": false,
+    "load_4bit": false,
+    "device": "cuda"
+  },
+  "ratios": [
+    0.1,
+    0.4,
+    0.7,
+    0.9
+  ],
+  "results": [
+    {
+      "ratio": 0.1,
+      "total": 8,
+      "correct": 6,
+      "acc": 0.75,
+      "mean_symbolic_ppl": 802725443.5,
+      "detail_file": "logs/debug-qwen3-vl-8b-physics-ratio/prefixkv/2026-04-06-18-17-17/ratio_0.1_details.jsonl"
+    },
+    {
+      "ratio": 0.4,
+      "total": 8,
+      "correct": 6,
+      "acc": 0.75,
+      "mean_symbolic_ppl": 802725443.5,
+      "detail_file": "logs/debug-qwen3-vl-8b-physics-ratio/prefixkv/2026-04-06-18-17-17/ratio_0.4_details.jsonl"
+    },
+    {
+      "ratio": 0.7,
+      "total": 8,
+      "correct": 6,
+      "acc": 0.75,
+      "mean_symbolic_ppl": 802725443.5,
+      "detail_file": "logs/debug-qwen3-vl-8b-physics-ratio/prefixkv/2026-04-06-18-17-17/ratio_0.7_details.jsonl"
+    },
+    {
+      "ratio": 0.9,
+      "total": 8,
+      "correct": 6,
+      "acc": 0.75,
+      "mean_symbolic_ppl": 802725443.5,
+      "detail_file": "logs/debug-qwen3-vl-8b-physics-ratio/prefixkv/2026-04-06-18-17-17/ratio_0.9_details.jsonl"
+    }
+  ]
+}

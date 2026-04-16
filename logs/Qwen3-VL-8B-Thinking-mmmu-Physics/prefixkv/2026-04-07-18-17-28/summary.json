@@ -1,0 +1,93 @@
+{
+  "args": {
+    "model_path": "./models/Qwen3-VL-8B-Thinking",
+    "data_path": "./data/mmmu/Physics/validation-00000-of-00001.parquet",
+    "eval_samples": -1,
+    "ratios": "0.1,0.4,0.7,0.9",
+    "exp_name": "Qwen3-VL-8B-Thinking-mmmu-Physics",
+    "method": "prefixkv",
+    "start_size": 1,
+    "recent_size": 2047,
+    "max_new_tokens": 32768,
+    "max_image_size": 768,
+    "prompt_style": "strict",
+    "profile": false,
+    "online_profile": true,
+    "progress_every": 1,
+    "stage_every": 1,
+    "print_samples": true,
+    "print_max_chars": 4000,
+    "local_files_only": true,
+    "load_8bit": false,
+    "load_4bit": false,
+    "device": "cuda"
+  },
+  "ratios": [
+    0.1,
+    0.4,
+    0.7,
+    0.9
+  ],
+  "results": [
+    {
+      "ratio": 0.1,
+      "total": 30,
+      "correct": 26,
+      "acc": 0.8666666666666667,
+      "mean_standard_ppl": 92.63421346346537,
+      "mean_optimized_ppl": null,
+      "mean_gold_choice_prob": null,
+      "mean_sample_sec": 314.1616977258314,
+      "mean_generation_sec": 157.40140604845948,
+      "mean_output_sec": 157.40140604845948,
+      "mean_scoring_sec": 156.74149057452644,
+      "ratio_log_file": "logs/Qwen3-VL-8B-Thinking-mmmu-Physics/prefixkv/2026-04-07-18-17-28/ratio_0.1.log",
+      "detail_file": "logs/Qwen3-VL-8B-Thinking-mmmu-Physics/prefixkv/2026-04-07-18-17-28/ratio_0.1_details.jsonl"
+    },
+    {
+      "ratio": 0.4,
+      "total": 30,
+      "correct": 19,
+      "acc": 0.6333333333333333,
+      "mean_standard_ppl": 223.26018180847169,
+      "mean_optimized_ppl": null,
+      "mean_gold_choice_prob": null,
+      "mean_sample_sec": 714.7309563385672,
+      "mean_generation_sec": 359.06195881267774,
+      "mean_output_sec": 359.06195881267774,
+      "mean_scoring_sec": 355.65181418153225,
+      "ratio_log_file": "logs/Qwen3-VL-8B-Thinking-mmmu-Physics/prefixkv/2026-04-07-18-17-28/ratio_0.4.log",
+      "detail_file": "logs/Qwen3-VL-8B-Thinking-mmmu-Physics/prefixkv/2026-04-07-18-17-28/ratio_0.4_details.jsonl"
+    },
+    {
+      "ratio": 0.7,
+      "total": 30,
+      "correct": 10,
+      "acc": 0.3333333333333333,
+      "mean_standard_ppl": 418.2480387687683,
+      "mean_optimized_ppl": null,
+      "mean_gold_choice_prob": null,
+      "mean_sample_sec": 927.8467748000403,
+      "mean_generation_sec": 464.642601298017,
+      "mean_output_sec": 464.642601298017,
+      "mean_scoring_sec": 463.1856331995378,
+      "ratio_log_file": "logs/Qwen3-VL-8B-Thinking-mmmu-Physics/prefixkv/2026-04-07-18-17-28/ratio_0.7.log",
+      "detail_file": "logs/Qwen3-VL-8B-Thinking-mmmu-Physics/prefixkv/2026-04-07-18-17-28/ratio_0.7_details.jsonl"
+    },
+    {
+      "ratio": 0.9,
+      "total": 30,
+      "correct": 9,
+      "acc": 0.3,
+      "mean_standard_ppl": 925.8052094777426,
+      "mean_optimized_ppl": null,
+      "mean_gold_choice_prob": null,
+      "mean_sample_sec": 787.9265480017677,
+      "mean_generation_sec": 394.72698773621426,
+      "mean_output_sec": 394.72698773621426,
+      "mean_scoring_sec": 393.1786253258198,
+      "ratio_log_file": "logs/Qwen3-VL-8B-Thinking-mmmu-Physics/prefixkv/2026-04-07-18-17-28/ratio_0.9.log",
+      "detail_file": "logs/Qwen3-VL-8B-Thinking-mmmu-Physics/prefixkv/2026-04-07-18-17-28/ratio_0.9_details.jsonl"
+    }
+  ]
+}

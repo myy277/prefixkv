@@ -1,0 +1,93 @@
+{
+  "args": {
+    "model_path": "./models/Qwen3-VL-8B-Thinking",
+    "data_path": "./data/mmmu/Diagnostics_and_Laboratory_Medicine/validation-00000-of-00001.parquet",
+    "eval_samples": -1,
+    "ratios": "0.1,0.4,0.7,0.9",
+    "exp_name": "Qwen3-VL-8B-Thinking-mmmu-Diagnostics_and_Laboratory_Medicine",
+    "method": "prefixkv",
+    "start_size": 1,
+    "recent_size": 2047,
+    "max_new_tokens": 32768,
+    "max_image_size": 768,
+    "prompt_style": "strict",
+    "profile": false,
+    "online_profile": true,
+    "progress_every": 1,
+    "stage_every": 1,
+    "print_samples": true,
+    "print_max_chars": 4000,
+    "local_files_only": true,
+    "load_8bit": false,
+    "load_4bit": false,
+    "device": "cuda"
+  },
+  "ratios": [
+    0.1,
+    0.4,
+    0.7,
+    0.9
+  ],
+  "results": [
+    {
+      "ratio": 0.1,
+      "total": 30,
+      "correct": 16,
+      "acc": 0.5333333333333333,
+      "mean_standard_ppl": 150.52716398239136,
+      "mean_optimized_ppl": null,
+      "mean_gold_choice_prob": null,
+      "mean_sample_sec": 230.14768917503145,
+      "mean_generation_sec": 115.48031758711052,
+      "mean_output_sec": 115.48031758711052,
+      "mean_scoring_sec": 114.60067726920049,
+      "ratio_log_file": "logs/Qwen3-VL-8B-Thinking-mmmu-Diagnostics_and_Laboratory_Medicine/prefixkv/2026-04-08-17-09-58/ratio_0.1.log",
+      "detail_file": "logs/Qwen3-VL-8B-Thinking-mmmu-Diagnostics_and_Laboratory_Medicine/prefixkv/2026-04-08-17-09-58/ratio_0.1_details.jsonl"
+    },
+    {
+      "ratio": 0.4,
+      "total": 30,
+      "correct": 4,
+      "acc": 0.13333333333333333,
+      "mean_standard_ppl": 364.8011275609334,
+      "mean_optimized_ppl": null,
+      "mean_gold_choice_prob": null,
+      "mean_sample_sec": 593.2535310739457,
+      "mean_generation_sec": 316.9799045171084,
+      "mean_output_sec": 316.9799045171084,
+      "mean_scoring_sec": 276.2095323545703,
+      "ratio_log_file": "logs/Qwen3-VL-8B-Thinking-mmmu-Diagnostics_and_Laboratory_Medicine/prefixkv/2026-04-08-17-09-58/ratio_0.4.log",
+      "detail_file": "logs/Qwen3-VL-8B-Thinking-mmmu-Diagnostics_and_Laboratory_Medicine/prefixkv/2026-04-08-17-09-58/ratio_0.4_details.jsonl"
+    },
+    {
+      "ratio": 0.7,
+      "total": 30,
+      "correct": 6,
+      "acc": 0.2,
+      "mean_standard_ppl": 1203.3444705327352,
+      "mean_optimized_ppl": null,
+      "mean_gold_choice_prob": null,
+      "mean_sample_sec": 1171.8808545162203,
+      "mean_generation_sec": 586.9251979573862,
+      "mean_output_sec": 586.9251979573862,
+      "mean_scoring_sec": 584.88904798526,
+      "ratio_log_file": "logs/Qwen3-VL-8B-Thinking-mmmu-Diagnostics_and_Laboratory_Medicine/prefixkv/2026-04-08-17-09-58/ratio_0.7.log",
+      "detail_file": "logs/Qwen3-VL-8B-Thinking-mmmu-Diagnostics_and_Laboratory_Medicine/prefixkv/2026-04-08-17-09-58/ratio_0.7_details.jsonl"
+    },
+    {
+      "ratio": 0.9,
+      "total": 30,
+      "correct": 5,
+      "acc": 0.16666666666666666,
+      "mean_standard_ppl": 592.5258162180583,
+      "mean_optimized_ppl": null,
+      "mean_gold_choice_prob": null,
+      "mean_sample_sec": 494.24542993129387,
+      "mean_generation_sec": 247.6122154563122,
+      "mean_output_sec": 247.6122154563122,
+      "mean_scoring_sec": 246.56477388250642,
+      "ratio_log_file": "logs/Qwen3-VL-8B-Thinking-mmmu-Diagnostics_and_Laboratory_Medicine/prefixkv/2026-04-08-17-09-58/ratio_0.9.log",
+      "detail_file": "logs/Qwen3-VL-8B-Thinking-mmmu-Diagnostics_and_Laboratory_Medicine/prefixkv/2026-04-08-17-09-58/ratio_0.9_details.jsonl"
+    }
+  ]
+}

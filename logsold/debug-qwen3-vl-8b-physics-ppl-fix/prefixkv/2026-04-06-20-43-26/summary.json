@@ -1,0 +1,41 @@
+{
+  "args": {
+    "model_path": "./models/Qwen3-VL-8B-Thinking",
+    "data_path": "./data/mmmu/Physics/validation-00000-of-00001.parquet",
+    "eval_samples": 1,
+    "ratios": "0.1",
+    "exp_name": "debug-qwen3-vl-8b-physics-ppl-fix",
+    "method": "prefixkv",
+    "start_size": 1,
+    "recent_size": 2047,
+    "max_new_tokens": 4096,
+    "max_image_size": 768,
+    "prompt_style": "strict",
+    "profile": false,
+    "online_profile": true,
+    "stop_on_answer_tag": true,
+    "progress_every": 1,
+    "stage_every": 1,
+    "print_samples": true,
+    "print_max_chars": 4000,
+    "local_files_only": true,
+    "load_8bit": false,
+    "load_4bit": false,
+    "device": "cuda"
+  },
+  "ratios": [
+    0.1
+  ],
+  "results": [
+    {
+      "ratio": 0.1,
+      "total": 1,
+      "correct": 0,
+      "acc": 0.0,
+      "mean_answer_ppl": 18205689856.0,
+      "mean_choice_ppl": 4.178362762617596,
+      "mean_gold_choice_prob": 0.23932819068431854,
+      "detail_file": "logs/debug-qwen3-vl-8b-physics-ppl-fix/prefixkv/2026-04-06-20-43-26/ratio_0.1_details.jsonl"
+    }
+  ]
+}

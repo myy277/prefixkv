@@ -1,0 +1,5 @@
+ratio	total	correct	acc	mean_symbolic_ppl	detail_file
+0.1	30	22	0.733333	185244951.621207	logs/Qwen3-VL-8B-Thinking-mmmu-Finance/prefixkv/2026-04-05-21-11-55/ratio_0.1_details.jsonl
+0.4	30	22	0.733333	185244951.621207	logs/Qwen3-VL-8B-Thinking-mmmu-Finance/prefixkv/2026-04-05-21-11-55/ratio_0.4_details.jsonl
+0.7	30	22	0.733333	185244951.621207	logs/Qwen3-VL-8B-Thinking-mmmu-Finance/prefixkv/2026-04-05-21-11-55/ratio_0.7_details.jsonl
+0.9	30	22	0.733333	185244951.621207	logs/Qwen3-VL-8B-Thinking-mmmu-Finance/prefixkv/2026-04-05-21-11-55/ratio_0.9_details.jsonl

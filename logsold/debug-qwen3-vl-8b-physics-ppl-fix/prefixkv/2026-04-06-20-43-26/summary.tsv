@@ -1,0 +1,2 @@
+ratio	total	correct	acc	mean_answer_ppl	mean_choice_ppl	mean_gold_choice_prob	detail_file
+0.1	1	0	0.000000	18205689856.000000	4.178363	0.239328	logs/debug-qwen3-vl-8b-physics-ppl-fix/prefixkv/2026-04-06-20-43-26/ratio_0.1_details.jsonl
